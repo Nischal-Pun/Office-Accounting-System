@@ -8,30 +8,33 @@ import {
 
 import Sidebar from "./components/Sidebar";
 import Dashboard from "./pages/Dashboard";
+import Login from "./pages/Login";
 import "./App.css";
 
 function App() {
   return (
     <BrowserRouter>
-      <div className="app-container">
-
-        <Sidebar />
-
-        <main className="main-content">
           <Routes>
-            <Route
-              path="/"
-              element={<Navigate to="/dashboard" />}
-            />
-
+    <Route path="/Login" element={<Login/>}/>
             <Route
               path="/dashboard"
-              element={<Dashboard />}
-            />
-          </Routes>
+              element={
+                <div className="app-container">
+        <Sidebar />
+        <main className="main-content">
+              <Dashboard/>
         </main>
-
-      </div>
+      </div>}
+            />
+        <Route
+          path="/"
+          element={<Navigate to="/Login" />}
+          />
+        <Route
+          path="*"
+          element={<Navigate to="/Login" />}
+          />
+          </Routes>
     </BrowserRouter>
   );
 }
