@@ -8,7 +8,8 @@ import {
   Users,
   ArrowLeftRight,
   FileBarChart,
-  Settings
+  Settings,
+  LogOut
 } from "lucide-react";
 
 function Sidebar() {
@@ -51,6 +52,12 @@ function Sidebar() {
           );
         })}
       </nav>
+          <div className="sidebar-bottom">
+        <NavLink to="/login">
+          <LogOut size={20} />
+          <span>Logout</span>
+        </NavLink>
+      </div>
 
     </aside>
   );
