@@ -1,7 +1,4 @@
 
-/* =========================
-   SIDEBAR MAIN CONTAINER
-========================= */
 
 .sidebar {
   width: 270px;
@@ -17,10 +14,6 @@
   flex-shrink: 0;
 }
 
-/* =========================
-   SIDEBAR LOGO
-========================= */
-
 .logo {
   font-size: 25px;
   margin: 0 0 45px;
@@ -32,20 +25,12 @@
   color: #6bb88b;
 }
 
-/* =========================
-   MENU TITLE
-========================= */
-
 .menu-title {
   font-size: 13px;
   color: #a7c4bb;
   margin: 0 0 20px;
   letter-spacing: 1px;
 }
-
-/* =========================
-   NAVIGATION MENU
-========================= */
 
 .sidebar nav {
   display: flex;
@@ -78,9 +63,6 @@
   color: white;
 }
 
-/* =========================
-   LOGOUT SECTION
-========================= */
 
 .sidebar-bottom {
   margin-top: auto;
@@ -121,10 +103,6 @@
 .sidebar-bottom .logout-link:hover span {
   color: white;
 }
-
-/* =========================
-   RESPONSIVE SIDEBAR
-========================= */
 
 @media (max-width: 768px) {
   .sidebar {

@@ -1,10 +1,5 @@
-function Income() {
-  return (
-    <div>
-      <h1>Welcome to OfficePro</h1>
-      <p> Dashboard</p>
-    </div>
-  );
-}
+import Transactions from "../components/Transactions";
 
-export default Income;
+export default function Income() {
+  return <Transactions type="income" />;
+}

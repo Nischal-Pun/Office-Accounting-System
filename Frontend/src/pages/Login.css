@@ -21,17 +21,20 @@
 .login-left h1 {
   font-size: 45px;
   margin-bottom: 50px;
+  color: white;
 }
 
 .login-left h2 {
   font-size: 30px;
   margin-bottom: 20px;
+  color: white;
 }
 
 .login-left p {
   font-size: 16px;
   line-height: 1.8;
   max-width: 450px;
+  color: white;
 }
 .logo-green{
   color:#6bb88b ;
@@ -45,6 +48,9 @@
   padding: 30px;
   background: #f5f7fb;
 }
+.login-right h2{
+color: black;
+}
 
 .login-form {
   width: 100%;
@@ -53,7 +59,7 @@
 
 .login-form h2 {
   font-size: 30px;
-  color: #000000;
+  color: #eee2e2;
   margin-bottom: 10px;
 }
 

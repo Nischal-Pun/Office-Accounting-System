@@ -1,10 +1,5 @@
-function Expenses() {
-  return (
-    <div>
-      <h1>Welcome to OfficePro</h1>
-      <p> Dashboard</p>
-    </div>
-  );
-}
+import Transactions from "../components/Transactions";
 
-export default Expenses;
+export default function Expenses() {
+  return <Transactions type="expense" />;
+}

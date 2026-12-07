@@ -13,7 +13,7 @@ function Login() {
     e.preventDefault();
    if(email==="admin@gmail.com" && password==="admin123"){
     alert("login successful");
-    Navigate("/Dashboard");
+    Navigate("/dashboard");
    }else{
     alert("Invalid email or password!!!!");
    }
