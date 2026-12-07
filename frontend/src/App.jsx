@@ -6,7 +6,7 @@ import {
   Navigate
 } from "react-router-dom";
 
-import Sidebar from "./components/Sidebar";
+
 import DashboardLayout from "./components/DashboardLayout";
 
 import Dashboard from "./pages/Dashboard";
@@ -25,27 +25,13 @@ function App() {
   return (
     <BrowserRouter>
           <Routes>
-    <Route path="/Login" element={<Login/>}/>
-           <Route element={<DashboardLayout />}></Route>
-            <Route
-              path="/dashboard"
-              element={
-                <div className="app-container">
-        <Sidebar />
-        <main className="main-content">
-              <Dashboard/>
-        </main>
-      </div>}
-            />
-        <Route
-          path="/"
-          element={<Navigate to="/Login" />}
+    <Route path="/login" element={<Login/>}/>
+    <Route element={<DashboardLayout />}>
+        
+          <Route
+            path="/dashboard"
+            element={<Dashboard />}
           />
-        <Route
-          path="*"
-          element={<Navigate to="/Login" />}
-          />
-
           <Route
             path="/income"
             element={<Income />}
@@ -53,28 +39,37 @@ function App() {
           <Route
             path="/expenses"
             element={<Expenses />}
-          />
+            />
           <Route
             path="/employees"
             element={<Employee />}
-          />
+            />
           <Route
             path="/salary"
             element={<Salary/>}
-          />
+            />
           <Route
             path="/reports"
             element={<Reports/>}
-          />
+            />
           <Route
             path="/settings"
             element={<Settings/>}
-          />
+            />
           <Route
             path="/students"
             element={<Students/>}
-          />
+            />
+            </Route>
 
+          <Route
+            path="/"
+            element={<Navigate to="/login" />}
+            />
+          <Route
+            path="*"
+            element={<Navigate to="/login" />}
+            />
           </Routes>
     </BrowserRouter>
   );

@@ -1,6 +1,6 @@
 
 import { NavLink } from "react-router-dom";
-
+import "./Sidebar.css";
 import {
   LayoutDashboard,
   TrendingUp,
@@ -52,12 +52,12 @@ function Sidebar() {
           );
         })}
       </nav>
-          <div className="sidebar-bottom">
-        <NavLink to="/login">
-          <LogOut size={20} />
-          <span>Logout</span>
-        </NavLink>
-      </div>
+        <div className="sidebar-bottom">
+  <NavLink to="/login" className="logout-link">
+    <LogOut size={20} className="logout-icon" />
+    <span>Logout</span>
+  </NavLink>
+</div>
 
     </aside>
   );
