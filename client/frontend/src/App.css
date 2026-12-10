@@ -1,0 +1,23 @@
+
+/* Global box sizing */
+* {
+  box-sizing: border-box;
+}
+
+/* Main application layout */
+.app-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Main page content */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+}
