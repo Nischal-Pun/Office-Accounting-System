@@ -8,6 +8,7 @@ import {
 
 
 import DashboardLayout from "./components/DashboardLayout";
+import Transactions  from "./components/Transactions";
 
 import Dashboard from "./pages/Dashboard";
 import Login from "./pages/Login";
@@ -18,6 +19,9 @@ import Salary from "./pages/Salary";
 import Reports from "./pages/Reports";
 import Settings from "./pages/Settings";
 import Students from "./pages/Students";
+
+
+
 
 import "./App.css";
 
@@ -42,6 +46,7 @@ function App() {
             />
           <Route
             path="/employees"
+
             element={<Employee />}
             />
           <Route
