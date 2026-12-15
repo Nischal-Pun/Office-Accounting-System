@@ -19,7 +19,7 @@ import Salary from "./pages/Salary";
 import Reports from "./pages/Reports";
 import Settings from "./pages/Settings";
 import Students from "./pages/Students";
-
+import Accountants from "./pages/Accountants";
 
 
 
@@ -66,7 +66,7 @@ function App() {
             element={<Students/>}
             />
             </Route>
-
+    <Route path="/accountants" element={<Accountants />} />
           <Route
             path="/"
             element={<Navigate to="/login" />}

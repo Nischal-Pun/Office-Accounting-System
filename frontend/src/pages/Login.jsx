@@ -9,15 +9,33 @@ function Login() {
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
 
-  const handleSubmit =(e)  =>{
-    e.preventDefault();
-   if(email==="admin@gmail.com" && password==="admin123"){
-    alert("login successful");
-    Navigate("/dashboard");
-   }else{
-    alert("Invalid email or password!!!!");
-   }
+const handleSubmit = (e) => {
+  e.preventDefault();
+
+  let role = "";
+
+  if (email === "admin@gmail.com" && password === "admin123") {
+    role = "admin";
+  } 
+  else if (
+    email === "accountant@gmail.com" &&
+    password === "accountant123"
+  ) {
+    role = "accountant";
+  } 
+  else {
+    alert("Invalid email or password!");
+    return;
   }
+
+  alert("Login successful!");
+
+  Navigate("/dashboard", {
+    state: { role: role }
+  });
+};
+
+
   return (
     <div className="login-container">
 
