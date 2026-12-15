@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import "./Accountants.css";
 
 function Accountants() {
   const [accountants, setAccountants] = useState([]);
@@ -29,13 +30,18 @@ function Accountants() {
   };
 
   return (
-    <div className="accountants-page">
+    
+  <div className="accountants-page">
+
+    <div className="accountants-header">
       <h1>Accountant Management</h1>
       <p>Manage your accountant accounts.</p>
+    </div>
 
-      <form onSubmit={handleAddAccountant}>
-        <h2>Add New Accountant</h2>
+    <form className="accountants-form" onSubmit={handleAddAccountant}>
+      <h2>Add New Accountant</h2>
 
+      <div className="accountants-inputs">
         <input
           type="text"
           placeholder="Full Name"
@@ -67,13 +73,17 @@ function Accountants() {
           onChange={(e) => setPassword(e.target.value)}
           required
         />
+      </div>
 
-        <button type="submit">Add Accountant</button>
-      </form>
+      <button type="submit" className="add-accountant-btn">
+        + Add Accountant
+      </button>
+    </form>
 
+    <div className="accountants-list">
       <h2>Accountants List</h2>
 
-      <table>
+      <table className="accountants-table">
         <thead>
           <tr>
             <th>Name</th>
@@ -83,17 +93,26 @@ function Accountants() {
         </thead>
 
         <tbody>
-          {accountants.map((accountant) => (
-            <tr key={accountant.id}>
-              <td>{accountant.name}</td>
-              <td>{accountant.email}</td>
-              <td>{accountant.phone}</td>
+          {accountants.length === 0 ? (
+            <tr>
+              <td colSpan="3" className="accountants-empty">
+                No accountants added yet.
+              </td>
             </tr>
-          ))}
+          ) : (
+            accountants.map((accountant) => (
+              <tr key={accountant.id}>
+                <td>{accountant.name}</td>
+                <td>{accountant.email}</td>
+                <td>{accountant.phone}</td>
+              </tr>
+            ))
+          )}
         </tbody>
       </table>
     </div>
-  );
-}
 
+  </div>
+);
+}
 export default Accountants;
