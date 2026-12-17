@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import {  useMemo, useState } from "react";
 import {
   ArrowDownLeft,
   ArrowUpRight,
@@ -11,10 +11,8 @@ import {
   X,
   Trash2,
 } from "lucide-react";
+
 import "./Transaction.css";
-
-const STORAGE_KEY = "officepro-transactions-v1";
-
 const starterTransactions = [
   {
     id: 1,
@@ -82,19 +80,9 @@ const expenseCategories = [
 const money = (amount) =>
   `Rs. ${Number(amount || 0).toLocaleString("en-IN")}`;
 
-const readTransactions = () => {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    return saved ? JSON.parse(saved) : starterTransactions;
-  } catch {
-    return starterTransactions;
-  }
-};
-
 export default function Transactions({ type }) {
   const isIncome = type === "income";
-
-  const [transactions, setTransactions] = useState(readTransactions);
+const [transactions, setTransactions] = useState(starterTransactions);
   const [search, setSearch] = useState("");
   const [period, setPeriod] = useState("this-month");
   const [category, setCategory] = useState("All categories");
@@ -114,13 +102,7 @@ export default function Transactions({ type }) {
     note: "",
   });
 
-  useEffect(() => {
-    localStorage.setItem(
-      STORAGE_KEY,
-      JSON.stringify(transactions)
-    );
-  }, [transactions]);
-
+ 
   const ownTransactions = transactions.filter(
     (item) => item.type === type
   );

@@ -1,7 +1,6 @@
 
 import { useState } from "react";
 import "./Accountants.css";
-
 function Accountants() {
   const [accountants, setAccountants] = useState([]);
   const [name, setName] = useState("");

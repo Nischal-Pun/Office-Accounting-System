@@ -66,14 +66,17 @@ function App() {
             element={<Students/>}
             />
             </Route>
-    <Route path="/accountants" element={<Accountants />} />
+
+          <Route path="/accountants" 
+          element={<Accountants />}
+           />
           <Route
             path="/"
-            element={<Navigate to="/login" />}
+            element={<Navigate to="/Login" />}
             />
           <Route
             path="*"
-            element={<Navigate to="/login" />}
+            element={<Navigate to="/Login" />}
             />
           </Routes>
     </BrowserRouter>
