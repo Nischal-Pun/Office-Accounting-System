@@ -65,11 +65,11 @@ function App() {
             path="/students"
             element={<Students/>}
             />
-            </Route>
-
           <Route path="/accountants" 
           element={<Accountants />}
            />
+            </Route>
+
           <Route
             path="/"
             element={<Navigate to="/Login" />}

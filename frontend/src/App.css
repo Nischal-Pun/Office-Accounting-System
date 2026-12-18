@@ -6,18 +6,22 @@
 .app-container {
   display: flex;
   width: 100%;
+  height: 100vh;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow: hidden;
 }
+
 .main-content {
   flex: 1;
   min-width: 0;
-  min-height: 100vh;
+  height: 100vh;
+  min-height: 0;
   margin: 0;
   padding: 0;
   background: #f5f7fb;
+  overflow-y: auto;
+  overflow-x: hidden;
 }
-
 .role-switcher {
   display: flex;
   justify-content: flex-end;
