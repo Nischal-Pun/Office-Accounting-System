@@ -1,18 +1,21 @@
+
 const express = require("express");
 const cors = require("cors");
-const helmet = require("helmet");
 
 const app = express();
 
-app.use(helmet());
+// Allow frontend to communicate with backend
 app.use(cors({
-  origin: process.env.CLIENT_URL
+    origin: "http://localhost:5173"
 }));
 
+// Accept JSON data
 app.use(express.json());
 
+// Test API
 app.get("/", (req, res) => {
-  res.json({ message: "OAS API is running" });
+    res.send("Backend is connected successfully!");
 });
 
+// Export Express app
 module.exports = app;
