@@ -1,0 +1,160 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg,#05473f, #087e8b);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 70px;
+}
+.login-left h1 {
+  font-size: 45px;
+  margin-bottom: 50px;
+  color: white;
+}
+
+.login-left h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.login-left p {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 450px;
+  color: white;
+}
+.logo-green{
+  color:#6bb88b ;
+}
+
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: #f5f7fb;
+}
+.login-right h2{
+color: black;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-form h2 {
+  font-size: 30px;
+  color: #eee2e2;
+  margin-bottom: 10px;
+}
+
+.login-form > p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.login-form input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #087e8b;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box button {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: none;
+  background: none;
+  color: #087e8b;
+  cursor: pointer;
+}
+
+.password-box input {
+  padding-right: 65px !important;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.login-options a {
+  color: #087e8b;
+  text-decoration: none;
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #2b99a5;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background: #065e68;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-left {
+    padding: 40px 25px;
+  }
+
+  .login-left h1 {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .login-right {
+    padding: 40px 25px;
+  }
+}

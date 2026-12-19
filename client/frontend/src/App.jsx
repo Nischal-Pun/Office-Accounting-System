@@ -8,6 +8,7 @@ import {
 
 
 import DashboardLayout from "./components/DashboardLayout";
+import Transactions  from "./components/Transactions";
 
 import Dashboard from "./pages/Dashboard";
 import Login from "./pages/Login";
@@ -18,6 +19,9 @@ import Salary from "./pages/Salary";
 import Reports from "./pages/Reports";
 import Settings from "./pages/Settings";
 import Students from "./pages/Students";
+import Accountants from "./pages/Accountants";
+
+
 
 import "./App.css";
 
@@ -42,6 +46,7 @@ function App() {
             />
           <Route
             path="/employees"
+
             element={<Employee />}
             />
           <Route
@@ -60,15 +65,18 @@ function App() {
             path="/students"
             element={<Students/>}
             />
+          <Route path="/accountants" 
+          element={<Accountants />}
+           />
             </Route>
 
           <Route
             path="/"
-            element={<Navigate to="/login" />}
+            element={<Navigate to="/Login" />}
             />
           <Route
             path="*"
-            element={<Navigate to="/login" />}
+            element={<Navigate to="/Login" />}
             />
           </Routes>
     </BrowserRouter>
