@@ -1,6 +1,7 @@
 
 import { NavLink } from "react-router-dom";
 import "./Sidebar.css";
+
 import {
   LayoutDashboard,
   TrendingUp,
@@ -12,7 +13,9 @@ import {
   LogOut
 } from "lucide-react";
 
-function Sidebar() {
+function Sidebar({ userRole, view }) {
+  const showAccountants =
+    userRole === "admin" && view === "admin";
 
   const menuItems = [
     { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
@@ -22,6 +25,11 @@ function Sidebar() {
     { name: "Employees", path: "/employees", icon: Users },
     { name: "Salary", path: "/salary", icon: ArrowLeftRight },
     { name: "Reports", path: "/reports", icon: FileBarChart },
+
+    ...(showAccountants
+      ? [{ name: "Accountants", path: "/accountants", icon: Users }]
+      : []),
+
     { name: "Settings", path: "/settings", icon: Settings }
   ];
 
@@ -42,6 +50,7 @@ function Sidebar() {
             <NavLink
               key={item.name}
               to={item.path}
+              state={{ role: userRole, view }}
               className={({ isActive }) =>
                 isActive ? "active" : ""
               }
@@ -52,12 +61,13 @@ function Sidebar() {
           );
         })}
       </nav>
-        <div className="sidebar-bottom">
-  <NavLink to="/login" className="logout-link">
-    <LogOut size={20} className="logout-icon" />
-    <span>Logout</span>
-  </NavLink>
-</div>
+
+      <div className="sidebar-bottom">
+        <NavLink to="/login" className="logout-link">
+          <LogOut size={20} className="logout-icon" />
+          <span>Logout</span>
+        </NavLink>
+      </div>
 
     </aside>
   );
