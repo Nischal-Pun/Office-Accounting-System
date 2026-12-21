@@ -1,21 +1,21 @@
 const express = require("express");
 const router = express.Router();
 
+const protect = require("../middleware/authMiddleware");
+const adminOnly = require("../middleware/adminMiddleware");
+
 const {
   getAllUsers,
   getUserById,
   updateUser,
   updateUserRole,
-  deleteUser
+  deleteUser,
 } = require("../controllers/userController");
 
-const protect = require("../middleware/authMiddleware");
-const authorizeRole = require("../middleware/authorizeRole");
-
-router.get("/", protect, authorizeRole("Admin"), getAllUsers);
-router.get("/:id", protect, authorizeRole("Admin"), getUserById);
-router.put("/:id", protect, authorizeRole("Admin"), updateUser);
-router.patch("/:id/role", protect, authorizeRole("Admin"), updateUserRole);
-router.delete("/:id", protect, authorizeRole("Admin"), deleteUser);
+router.get("/", protect, adminOnly, getAllUsers);
+router.get("/:id", protect, adminOnly, getUserById);
+router.put("/:id", protect, adminOnly, updateUser);
+router.put("/:id/role", protect, adminOnly, updateUserRole);
+router.delete("/:id", protect, adminOnly, deleteUser);
 
 module.exports = router;

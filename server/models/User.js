@@ -23,6 +23,10 @@ const userSchema = new mongoose.Schema(
       type: String,
       enum: ["Admin", "Accountant", "Staff"],
       default: "Staff"
+    },
+    permissions: {
+      type: [String],
+      default: []
     }
   },
   {
