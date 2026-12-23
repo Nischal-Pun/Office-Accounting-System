@@ -1,0 +1,171 @@
+
+.salary-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7fb;
+  color: #1f2937;
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.salary-header {
+  margin-bottom: 25px;
+}
+
+.salary-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  color: #111827;
+}
+
+.salary-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Form and List Cards */
+
+.salary-form,
+.salary-list {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.salary-form h2,
+.salary-list h2 {
+  font-size: 18px;
+  margin: 0 0 18px;
+  color: #111827;
+}
+
+/* Input Fields */
+
+.salary-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.salary-inputs input,
+.salary-inputs select {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 13px;
+  outline: none;
+  background: white;
+  color: #374151;
+  box-sizing: border-box;
+}
+
+.salary-inputs input:focus,
+.salary-inputs select:focus {
+  border-color: #075e4f;
+}
+
+/* Net Salary Calculation */
+
+.salary-calculation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding: 14px;
+  background: #f0f7f5;
+  border-radius: 7px;
+}
+
+.salary-calculation span {
+  font-size: 14px;
+  color: #374151;
+}
+
+
+.salary-table td strong {
+  color: #075e4f;
+  font-weight: 700;
+}
+
+/* Add Button */
+
+.add-salary-btn {
+  margin-top: 15px;
+  padding: 9px 17px;
+  background: #075e4f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-salary-btn:hover {
+  background: #06483e;
+}
+
+/* Salary Table */
+
+.salary-list {
+  overflow-x: auto;
+}
+
+.salary-table {
+  min-width: 950px;
+}
+
+.salary-table th,
+.salary-table td {
+  white-space: nowrap;
+}
+.salary-table td {
+  padding: 14px;
+  font-size: 13px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.salary-empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 30px !important;
+}
+
+/* Payment Status */
+
+.salary-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.salary-paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.salary-pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .salary-page {
+    padding: 18px;
+  }
+
+  .salary-inputs {
+    grid-template-columns: 1fr;
+  }
+}
