@@ -33,14 +33,11 @@ function Employee() {
 
   return (
     <div className="employee-page">
-
-      {/* Header */}
       <div className="employee-header">
         <h1>Employee Management</h1>
         <p>Manage and monitor your registered employees.</p>
       </div>
 
-      {/* Add Employee Form */}
       <form
         className="employee-form"
         onSubmit={handleAddEmployee}
@@ -87,8 +84,6 @@ function Employee() {
           + Add Employee
         </button>
       </form>
-
-      {/* Employee List */}
       <div className="employee-list">
         <h2>Employees List</h2>
 

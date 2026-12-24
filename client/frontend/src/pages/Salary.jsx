@@ -66,13 +66,10 @@ function Salary() {
   return (
     <div className="salary-page">
 
-      {/* Header */}
       <div className="salary-header">
         <h1>Salary Management</h1>
         <p>Manage employee salaries and monthly payments.</p>
       </div>
-
-      {/* Add Salary Form */}
       <form className="salary-form" onSubmit={handleAddSalary}>
         <h2>Add New Salary Record</h2>
 
@@ -141,8 +138,6 @@ function Salary() {
           )}
 
         </div>
-
-        {/* Net Salary */}
         <div className="salary-calculation">
           <span>Net Salary:</span>
           <strong>{formatCurrency(netSalary)}</strong>
@@ -152,8 +147,6 @@ function Salary() {
           + Add Salary
         </button>
       </form>
-
-      {/* Salary Records */}
       <div className="salary-list">
         <h2>Salary Records</h2>
 
