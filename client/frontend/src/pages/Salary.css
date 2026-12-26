@@ -7,9 +7,12 @@
   color: #1f2937;
   box-sizing: border-box;
 }
+<<<<<<< HEAD
 
 /* Header */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-header {
   margin-bottom: 25px;
 }
@@ -24,9 +27,12 @@
   color: #6b7280;
   margin: 0;
 }
+<<<<<<< HEAD
 
 /* Form and List Cards */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-form,
 .salary-list {
   background: white;
@@ -35,22 +41,31 @@
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   margin-bottom: 25px;
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-form h2,
 .salary-list h2 {
   font-size: 18px;
   margin: 0 0 18px;
   color: #111827;
 }
+<<<<<<< HEAD
 
 /* Input Fields */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-inputs {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 12px;
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-inputs input,
 .salary-inputs select {
   width: 100%;
@@ -69,9 +84,12 @@
 .salary-inputs select:focus {
   border-color: #075e4f;
 }
+<<<<<<< HEAD
 
 /* Net Salary Calculation */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-calculation {
   display: flex;
   justify-content: space-between;
@@ -93,8 +111,11 @@
   font-weight: 700;
 }
 
+<<<<<<< HEAD
 /* Add Button */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .add-salary-btn {
   margin-top: 15px;
   padding: 9px 17px;
@@ -111,8 +132,11 @@
   background: #06483e;
 }
 
+<<<<<<< HEAD
 /* Salary Table */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-list {
   overflow-x: auto;
 }
@@ -138,8 +162,11 @@
   padding: 30px !important;
 }
 
+<<<<<<< HEAD
 /* Payment Status */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 .salary-status {
   display: inline-block;
   padding: 5px 10px;
@@ -157,9 +184,12 @@
   background: #fef3c7;
   color: #b45309;
 }
+<<<<<<< HEAD
 
 /* Responsive */
 
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
 @media (max-width: 650px) {
   .salary-page {
     padding: 18px;

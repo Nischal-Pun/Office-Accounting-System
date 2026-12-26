@@ -66,13 +66,19 @@ function Salary() {
   return (
     <div className="salary-page">
 
+<<<<<<< HEAD
       {/* Header */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <div className="salary-header">
         <h1>Salary Management</h1>
         <p>Manage employee salaries and monthly payments.</p>
       </div>
+<<<<<<< HEAD
 
       {/* Add Salary Form */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <form className="salary-form" onSubmit={handleAddSalary}>
         <h2>Add New Salary Record</h2>
 
@@ -141,8 +147,11 @@ function Salary() {
           )}
 
         </div>
+<<<<<<< HEAD
 
         {/* Net Salary */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
         <div className="salary-calculation">
           <span>Net Salary:</span>
           <strong>{formatCurrency(netSalary)}</strong>
@@ -152,8 +161,11 @@ function Salary() {
           + Add Salary
         </button>
       </form>
+<<<<<<< HEAD
 
       {/* Salary Records */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <div className="salary-list">
         <h2>Salary Records</h2>
 
@@ -203,7 +215,11 @@ function Salary() {
                     </span>
                   </td>
 
+<<<<<<< HEAD
                   <td>{salary.paidDate || "—"}</td>
+=======
+                  <td>{salary.paidDate || "ΓÇö"}</td>
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
                 </tr>
               ))
             )}
