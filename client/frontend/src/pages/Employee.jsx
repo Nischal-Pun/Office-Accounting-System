@@ -33,14 +33,20 @@ function Employee() {
 
   return (
     <div className="employee-page">
+<<<<<<< HEAD
 
       {/* Header */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <div className="employee-header">
         <h1>Employee Management</h1>
         <p>Manage and monitor your registered employees.</p>
       </div>
 
+<<<<<<< HEAD
       {/* Add Employee Form */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <form
         className="employee-form"
         onSubmit={handleAddEmployee}
@@ -87,8 +93,11 @@ function Employee() {
           + Add Employee
         </button>
       </form>
+<<<<<<< HEAD
 
       {/* Employee List */}
+=======
+>>>>>>> 53173023a6ae3dba593e77251426f85814def290
       <div className="employee-list">
         <h2>Employees List</h2>
 
