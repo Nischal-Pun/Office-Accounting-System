@@ -1,0 +1,116 @@
+
+.employee-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7fb;
+  color: #1f2937;
+  box-sizing: border-box;
+}
+
+.employee-header {
+  margin-bottom: 25px;
+}
+
+.employee-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  color: #111827;
+}
+
+.employee-header p {
+  color: #6b7280;
+  margin: 0;
+}
+
+.employee-form,
+.employee-list {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.employee-form h2,
+.employee-list h2 {
+  font-size: 18px;
+  margin: 0 0 18px;
+  color: #111827;
+}
+
+.employee-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.employee-inputs input {
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.employee-inputs input:focus {
+  border-color: #075e4f;
+}
+
+.add-employee-btn {
+  margin-top: 15px;
+  padding: 9px 17px;
+  background: #075e4f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-employee-btn:hover {
+  background: #06483e;
+}
+
+.employee-list {
+  overflow-x: auto;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employee-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-table td {
+  padding: 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 30px !important;
+}
+
+@media (max-width: 650px) {
+  .employee-page {
+    padding: 18px;
+  }
+
+  .employee-inputs {
+    grid-template-columns: 1fr;
+  }
+}

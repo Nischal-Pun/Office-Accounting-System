@@ -1,5 +1,4 @@
 
-
 .dashboard {
   width: 100%;
   max-width: 1500px;
@@ -10,7 +9,7 @@
   box-sizing: border-box;
 }
 
-
+/* Header */
 .dashboard-header {
   display: flex;
   justify-content: space-between;
@@ -37,6 +36,31 @@
   border-radius: 8px;
   color: #334155;
   font-size: 14px;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.quick-actions button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.quick-actions button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
 }
 
 /* Summary Cards */
@@ -133,6 +157,7 @@
   color: #16a34a;
   font-size: 12px;
 }
+
 /* Charts */
 .charts-grid {
   display: grid;
@@ -142,7 +167,9 @@
 }
 
 .chart-card,
-.transactions-card {
+.transactions-card,
+.activity-card,
+.payment-card {
   background: white;
   padding: 22px;
   border: 1px solid #e2e8f0;
@@ -168,6 +195,50 @@
   color: #64748b;
 }
 
+/* Chart Filters */
+.chart-filter {
+  padding: 8px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: white;
+  color: #475569;
+  outline: none;
+}
+
+/* Expense Categories */
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.category-info {
+  display: flex;
+  justify-content: space-between;
+  color: #475569;
+  font-size: 13px;
+}
+
+.progress-bar {
+  height: 9px;
+  background: #f1f5f9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: #2563eb;
+}
+
+/* Transactions */
 .table-wrapper {
   width: 100%;
   overflow-x: auto;
@@ -177,6 +248,7 @@
   width: 100%;
   border-collapse: collapse;
   text-align: left;
+  min-width: 600px;
 }
 
 .transactions-card th {
@@ -207,12 +279,120 @@
   font-weight: 600;
 }
 
+/* Status Badges */
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status.paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status.overdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Bottom Sections */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+/* Pending Payments */
+.payment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.payment-item:last-child {
+  border-bottom: none;
+}
+
+.payment-info h4 {
+  color: #1e293b;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.payment-info p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0;
+}
+
+.payment-amount {
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Recent Activities */
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  margin-top: 5px;
+  background: #2563eb;
+  border-radius: 50%;
+}
+
+.activity-info p {
+  color: #334155;
+  font-size: 13px;
+  margin: 0 0 5px;
+}
+
+.activity-info span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* Responsive */
 @media (max-width: 1100px) {
   .summary-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .bottom-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -242,7 +422,18 @@
   }
 
   .chart-card,
-  .transactions-card {
+  .transactions-card,
+  .activity-card,
+  .payment-card {
     padding: 15px;
+  }
+
+  .quick-actions button {
+    flex: 1 1 40%;
+  }
+
+  .card-header {
+    flex-wrap: wrap;
+    gap: 10px;
   }
 }
